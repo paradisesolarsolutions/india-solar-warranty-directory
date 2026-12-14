@@ -1,0 +1,1023 @@
+{
+  "source": "https://www.paradisesolarsolutions.in/warranty-support",
+  "license": "CC-BY-4.0",
+  "total_brands": 50,
+  "brands": [
+    {
+      "id": "tata-power-solar",
+      "company": "TATA Power Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr Linear Power · 5–10 Yr Inverter",
+      "phones": [
+        {
+          "label": "Rooftop / Sales Toll-Free",
+          "number": "1800 257 7777"
+        },
+        {
+          "label": "Solar Pumps Toll-Free",
+          "number": "1800 419 8777"
+        }
+      ],
+      "emails": [
+        "care@tatapower.com",
+        "customersupportsquad@tatapower.com",
+        "precommissioning@tatapower.com"
+      ],
+      "complaint_portal_url": "https://www.tatapowersolar.com/contact-us/",
+      "portal_label": "Tata Power Solar Support"
+    },
+    {
+      "id": "utl-solar",
+      "company": "UTL Solar (Fujiyama Power)",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–7 Yr GTI / Hybrid · 12 Yr Panel · 3–5 Yr Battery",
+      "phones": [
+        {
+          "label": "Service Helpline",
+          "number": "8510 885 885"
+        },
+        {
+          "label": "Alternate Service",
+          "number": "9250885885"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 9220102888"
+        }
+      ],
+      "emails": [
+        "service@utlups.com",
+        "sales@utlups.com"
+      ],
+      "complaint_portal_url": "https://www.upsinverter.com/utl-service-centre/",
+      "portal_label": "UTL Complaint & Service Portal"
+    },
+    {
+      "id": "avaada-electro",
+      "company": "Avaada Electro (Avaada Solar)",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 30 Yr N-Type TOPCon Linear Performance",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 571 3094"
+        },
+        {
+          "label": "Noida Desk",
+          "number": "0120-6975000"
+        },
+        {
+          "label": "Mumbai Desk",
+          "number": "+91 22 6140 8000"
+        }
+      ],
+      "emails": [
+        "avaada@avaada.com",
+        "sales@avaada.com"
+      ],
+      "complaint_portal_url": "https://www.avaada.com/contact/",
+      "portal_label": "Avaada Official Support Desk"
+    },
+    {
+      "id": "adani-solar",
+      "company": "Adani Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr Bifacial / TOPCon Output Warranty",
+      "phones": [
+        {
+          "label": "Corporate Desk",
+          "number": "+91 79 2656 5555"
+        },
+        {
+          "label": "24x7 Consumer Helpline",
+          "number": "19122"
+        }
+      ],
+      "emails": [
+        "cs@adani.com"
+      ],
+      "complaint_portal_url": "https://www.adanisolar.com/contact-us",
+      "portal_label": "Adani Solar Contact & Claims"
+    },
+    {
+      "id": "waaree-energies",
+      "company": "Waaree Energies",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 27–30 Yr Linear Power · 5–10 Yr GTI",
+      "phones": [
+        {
+          "label": "Toll-Free (Mon–Sat)",
+          "number": "1800 2121 321"
+        }
+      ],
+      "emails": [
+        "waaree@waaree.com",
+        "ecommerce@waaree.com"
+      ],
+      "complaint_portal_url": "https://www.waaree.com/contact-us",
+      "portal_label": "Waaree Warranty & Ticket Desk"
+    },
+    {
+      "id": "microtek",
+      "company": "Microtek",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–7 Yr On-Grid GTI · 2–5 Yr Hybrid & Solar UPS",
+      "phones": [
+        {
+          "label": "Helpline & WhatsApp",
+          "number": "+91 7283838383"
+        }
+      ],
+      "emails": [
+        "cc@microtek.in",
+        "ho@microtek.in"
+      ],
+      "complaint_portal_url": "https://www.microtek.in/customer-care",
+      "portal_label": "Microtek Customer Care Portal"
+    },
+    {
+      "id": "luminous",
+      "company": "Luminous Power Technologies",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–7 Yr Solar GTI · 2–5 Yr Hybrid · 36–60 Mo Battery",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 103 3039"
+        },
+        {
+          "label": "Service Helpline",
+          "number": "9999933039"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 7042833939"
+        }
+      ],
+      "emails": [
+        "care@luminousindia.com"
+      ],
+      "complaint_portal_url": "https://www.luminousindia.com/service-request",
+      "portal_label": "Luminous Service Request Portal"
+    },
+    {
+      "id": "havells",
+      "company": "Havells India (Enviro GTI)",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "7–10 Yr Enviro Grid-Tie Inverter · 25 Yr Panel",
+      "phones": [
+        {
+          "label": "Customer Care",
+          "number": "080-45771313"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 9711773333"
+        }
+      ],
+      "emails": [
+        "customercare@havells.com"
+      ],
+      "complaint_portal_url": "https://www.havells.com/en/consumer/service-request.html",
+      "portal_label": "Havells One Service Portal"
+    },
+    {
+      "id": "solis-ginlong",
+      "company": "Solis Inverters (Ginlong)",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr Standard & Extended String Inverter Warranty",
+      "phones": [
+        {
+          "label": "India Service Hotline",
+          "number": "+91 90906 09037"
+        }
+      ],
+      "emails": [
+        "inservice@solisinverters.com",
+        "indiasales@ginlong.com"
+      ],
+      "complaint_portal_url": "https://www.solisinverters.com/in/service.html",
+      "portal_label": "Solis India Service Ticket"
+    },
+    {
+      "id": "solax-power",
+      "company": "SolaX Power India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr On-Grid & Hybrid X-Series Inverter Warranty",
+      "phones": [
+        {
+          "label": "Service Desk (SolaXCloud)",
+          "number": "Email / Portal Ticket"
+        }
+      ],
+      "emails": [
+        "service.india@solaxpower.com",
+        "sales.india@solaxpower.com"
+      ],
+      "complaint_portal_url": "https://www.solaxpower.com/contact/",
+      "portal_label": "SolaXCloud Support Portal"
+    },
+    {
+      "id": "vikram-solar",
+      "company": "Vikram Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 27–30 Yr Linear Power Output Warranty",
+      "phones": [
+        {
+          "label": "Toll-Free India",
+          "number": "1800 212 8200"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 90070 18200"
+        }
+      ],
+      "emails": [
+        "customercare@vikramsolar.com",
+        "sales@vikramsolar.com"
+      ],
+      "complaint_portal_url": "https://www.vikramsolar.com/vikicare/",
+      "portal_label": "VIKICARE Warranty Portal"
+    },
+    {
+      "id": "renewsys",
+      "company": "RenewSys India",
+      "category": "Solar Panels",
+      "warranty_summary": "10–12 Yr Product · 25–30 Yr Linear Power Warranty",
+      "phones": [
+        {
+          "label": "Corporate Desk",
+          "number": "+91 22 6810 0500"
+        }
+      ],
+      "emails": [
+        "renewsys@renewsysindia.com"
+      ],
+      "complaint_portal_url": "https://www.renewsysworld.com/contact-us",
+      "portal_label": "RenewSys Warranty Claim Form"
+    },
+    {
+      "id": "saatvik-solar",
+      "company": "Saatvik Green Energy",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 27–30 Yr TOPCon & Mono-PERC Warranty",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 547 1151"
+        }
+      ],
+      "emails": [
+        "cs@saatvikgroup.com",
+        "crm.solarmodule@saatvikgroup.com"
+      ],
+      "complaint_portal_url": "https://saatvikgroup.com/contact-us/",
+      "portal_label": "Saatvik Module Claim Desk"
+    },
+    {
+      "id": "premier-energies",
+      "company": "Premier Energies",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr Performance via WATT Portal",
+      "phones": [
+        {
+          "label": "Service Desk",
+          "number": "+91 73307 07772"
+        }
+      ],
+      "emails": [
+        "service@premierenergies.com",
+        "hello@premierenergies.com"
+      ],
+      "complaint_portal_url": "https://www.premierenergies.com/contact-us",
+      "portal_label": "Premier WATT Claim Portal"
+    },
+    {
+      "id": "goldi-solar",
+      "company": "Goldi Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr HELOC Pro Linear Output",
+      "phones": [
+        {
+          "label": "Toll-Free IVRS",
+          "number": "1800 833 5511"
+        }
+      ],
+      "emails": [
+        "cs@goldisolar.com",
+        "info@goldisolar.com"
+      ],
+      "complaint_portal_url": "https://goldisolar.com/contact-us/",
+      "portal_label": "Goldi Solar Customer Care"
+    },
+    {
+      "id": "emmvee-solar",
+      "company": "Emmvee Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr TOPCon / Mono-PERC Output",
+      "phones": [
+        {
+          "label": "Service & HQ",
+          "number": "+91 80 2217 4333"
+        }
+      ],
+      "emails": [
+        "info@emmvee.in",
+        "sales@emmvee.in"
+      ],
+      "complaint_portal_url": "https://www.emmveewarranty.com/",
+      "portal_label": "Emmvee Warranty Access Portal"
+    },
+    {
+      "id": "rayzon-solar",
+      "company": "Rayzon Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12–15 Yr Product · 27–30 Yr Linear Power Warranty",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 123 1232"
+        },
+        {
+          "label": "Support Desk",
+          "number": "+91 96380 00461"
+        },
+        {
+          "label": "Alternate Helpline",
+          "number": "+91 8000 66 3030"
+        }
+      ],
+      "emails": [
+        "contact@rayzonenergies.com",
+        "info@rayzon.in"
+      ],
+      "complaint_portal_url": "https://rayzonsolar.com/contact-us/",
+      "portal_label": "Rayzon Support & Claims"
+    },
+    {
+      "id": "navitas-solar",
+      "company": "Navitas Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 27 Yr Linear Output Warranty",
+      "phones": [
+        {
+          "label": "Customer Care",
+          "number": "+91 70 690 70 990"
+        }
+      ],
+      "emails": [
+        "info@navitassolar.com"
+      ],
+      "complaint_portal_url": "https://www.navitassolar.com/contact-us/",
+      "portal_label": "Navitas Consumer Complaint Desk"
+    },
+    {
+      "id": "jakson-solar",
+      "company": "Jakson Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr Helia Series Linear Warranty",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 103 2600"
+        }
+      ],
+      "emails": [
+        "solar-bu@jakson.com",
+        "contact@jakson.com"
+      ],
+      "complaint_portal_url": "https://www.jakson.com/contact-us/",
+      "portal_label": "Jakson Solar Support Desk"
+    },
+    {
+      "id": "gautam-solar",
+      "company": "Gautam Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 27–30 Yr TOPCon & Mono-PERC Output",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 532 0800"
+        },
+        {
+          "label": "WhatsApp / Support",
+          "number": "+91 93117 97248"
+        }
+      ],
+      "emails": [
+        "info@gautamsolar.com"
+      ],
+      "complaint_portal_url": "https://gautamsolar.com/contact-us/",
+      "portal_label": "Gautam Solar Service Desk"
+    },
+    {
+      "id": "alpex-solar",
+      "company": "Alpex Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr ALMM Module Warranty",
+      "phones": [
+        {
+          "label": "Noida Office",
+          "number": "+91 120 2341146"
+        },
+        {
+          "label": "Delhi Desk",
+          "number": "+91 11 42576121"
+        }
+      ],
+      "emails": [
+        "info@alpex.in",
+        "cs@alpex.in"
+      ],
+      "complaint_portal_url": "https://www.alpexsolar.com/contact-us",
+      "portal_label": "Alpex Solar Support Portal"
+    },
+    {
+      "id": "insolation-energy",
+      "company": "Insolation Energy (INA Solar)",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 25–30 Yr Linear Power Warranty",
+      "phones": [
+        {
+          "label": "Support Desk 1",
+          "number": "+91 7240 444 666"
+        },
+        {
+          "label": "Support Desk 2",
+          "number": "+91 91733 91733"
+        }
+      ],
+      "emails": [
+        "info@insolationenergy.in",
+        "enquiry@insolationenergy.in"
+      ],
+      "complaint_portal_url": "https://insolationenergy.in/contact-us/",
+      "portal_label": "INA Solar Support Desk"
+    },
+    {
+      "id": "pahal-solar",
+      "company": "Pahal Solar",
+      "category": "Solar Panels",
+      "warranty_summary": "12 Yr Product · 27–30 Yr Module Output Warranty",
+      "phones": [
+        {
+          "label": "Support Desk",
+          "number": "+91 9081613100"
+        },
+        {
+          "label": "Complaint Line",
+          "number": "+91 9724164242"
+        }
+      ],
+      "emails": [
+        "support@pahalsolar.com",
+        "complain@pahalsolar.com"
+      ],
+      "complaint_portal_url": "https://www.pahalsolar.com/contact-us/",
+      "portal_label": "Pahal Solar Complaint Desk"
+    },
+    {
+      "id": "solarium-green",
+      "company": "Solarium Green Energy",
+      "category": "Solar Panels",
+      "warranty_summary": "10–12 Yr Product · 25 Yr Module & EPC Warranty",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "+91 9522495229"
+        },
+        {
+          "label": "Support Helpline",
+          "number": "+91 8003080020"
+        }
+      ],
+      "emails": [
+        "info@solariumenergy.in"
+      ],
+      "complaint_portal_url": "https://solariumenergy.in/contact-us/",
+      "portal_label": "Solarium Support Portal"
+    },
+    {
+      "id": "sungrow",
+      "company": "Sungrow Power India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr String & Central Inverter via iSolarCloud",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 890 0107"
+        },
+        {
+          "label": "India Service",
+          "number": "+91 8287233233"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 96069 82383"
+        }
+      ],
+      "emails": [
+        "service@sungrowpower.com",
+        "info-sgin@in.sungrowpower.com"
+      ],
+      "complaint_portal_url": "https://en.sungrowpower.com/service-support",
+      "portal_label": "Sungrow iSolarCloud Support"
+    },
+    {
+      "id": "growatt",
+      "company": "Growatt New Energy",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr String & Hybrid Inverter via OSS Portal",
+      "phones": [
+        {
+          "label": "Service Desk",
+          "number": "+86 755 27471942"
+        }
+      ],
+      "emails": [
+        "service@growatt.com"
+      ],
+      "complaint_portal_url": "https://www.ginverter.com/support/warranty",
+      "portal_label": "Growatt OSS Ticket Portal"
+    },
+    {
+      "id": "goodwe",
+      "company": "GoodWe India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr On-Grid & Hybrid via SEMS Monitoring",
+      "phones": [
+        {
+          "label": "India Service Hotline",
+          "number": "09355886166"
+        }
+      ],
+      "emails": [
+        "service.in@goodwe.com"
+      ],
+      "complaint_portal_url": "https://en.goodwe.com/warranty-policy",
+      "portal_label": "GoodWe SEMS Warranty Portal"
+    },
+    {
+      "id": "deye",
+      "company": "Deye Inverter India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr Hybrid & String Inverter Warranty",
+      "phones": [
+        {
+          "label": "Pune Service Center",
+          "number": "+91 7888 245 837"
+        }
+      ],
+      "emails": [
+        "Service_india@deye.com.cn",
+        "service@deye.com.cn"
+      ],
+      "complaint_portal_url": "https://www.deyeinverter.com/contact.html",
+      "portal_label": "Deye India Service Desk"
+    },
+    {
+      "id": "fronius",
+      "company": "Fronius India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr Austrian SnapINverter & GEN24 Warranty",
+      "phones": [
+        {
+          "label": "Pune HQ",
+          "number": "+91 20 6717 7400"
+        },
+        {
+          "label": "Service Line",
+          "number": "+91 9607987766"
+        }
+      ],
+      "emails": [
+        "pv-sales@fronius.com",
+        "sales.india@fronius.com"
+      ],
+      "complaint_portal_url": "https://www.fronius.com/en-in/india/solar-energy/installers-partners/service-support",
+      "portal_label": "Fronius Solar.SOS Portal"
+    },
+    {
+      "id": "sma-solar",
+      "company": "SMA Solar India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr Sunny Boy / Tripower Factory Warranty",
+      "phones": [
+        {
+          "label": "India Service Line",
+          "number": "+91 22 61713888"
+        },
+        {
+          "label": "Thane Office",
+          "number": "+91 22 61713800"
+        }
+      ],
+      "emails": [
+        "Service@SMA-India.com",
+        "marketing@sma-india.com"
+      ],
+      "complaint_portal_url": "https://www.sma-india.com/service-support",
+      "portal_label": "SMA Online Service Center"
+    },
+    {
+      "id": "delta-electronics",
+      "company": "Delta Electronics India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr RPI String Inverter OEM Support",
+      "phones": [
+        {
+          "label": "India Support Desk",
+          "number": "+91 124 4874900"
+        }
+      ],
+      "emails": [
+        "solarsales@deltaww.com"
+      ],
+      "complaint_portal_url": "https://www.deltaelectronicsindia.com/en-IN/services/Solar-Inverter-Support",
+      "portal_label": "Delta India Support Desk"
+    },
+    {
+      "id": "huawei-fusionsolar",
+      "company": "Huawei FusionSolar India",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "5–10 Yr SUN2000 Smart String Inverter Warranty",
+      "phones": [
+        {
+          "label": "Gurugram Corporate",
+          "number": "0124-4774700"
+        }
+      ],
+      "emails": [
+        "APSupport@huawei.com",
+        "support@huawei.com"
+      ],
+      "complaint_portal_url": "https://solar.huawei.com/in/support",
+      "portal_label": "FusionSolar Smart PV Support"
+    },
+    {
+      "id": "polycab-solar",
+      "company": "Polycab India (Solar & Cables)",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "5–7 Yr Solar GTI · 25 Yr DC Solar Cable Warranty",
+      "phones": [
+        {
+          "label": "Toll-Free Helpline",
+          "number": "1800 267 0008"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 7304485540"
+        }
+      ],
+      "emails": [
+        "customercare@polycab.com",
+        "info@polycab.com"
+      ],
+      "complaint_portal_url": "https://polycab.com/contact-us/",
+      "portal_label": "Polycab Care Portal"
+    },
+    {
+      "id": "ksolare",
+      "company": "Ksolare Energy",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "7–10 Yr Made-in-India On-Grid & Hybrid Inverters",
+      "phones": [
+        {
+          "label": "Service Line 1",
+          "number": "+91 8530111222"
+        },
+        {
+          "label": "Service Line 2",
+          "number": "+91 7030955501"
+        }
+      ],
+      "emails": [
+        "service@ksolare.com",
+        "sales@ksolare.com"
+      ],
+      "complaint_portal_url": "https://www.ksolare.com/contact-us/",
+      "portal_label": "Ksolare Service Ticket"
+    },
+    {
+      "id": "livguard-solar",
+      "company": "Livguard Solar",
+      "category": "Batteries & Storage",
+      "warranty_summary": "36–60 Mo Tall Tubular Battery · 2–5 Yr Hybrid PCU",
+      "phones": [
+        {
+          "label": "Solar Helpline",
+          "number": "+91 9999039039"
+        }
+      ],
+      "emails": [
+        "customercare@livguard.com"
+      ],
+      "complaint_portal_url": "https://www.livguardsolar.com/contact-us",
+      "portal_label": "Livguard Service Portal"
+    },
+    {
+      "id": "exide-solar",
+      "company": "Exide Industries (Solar)",
+      "category": "Batteries & Storage",
+      "warranty_summary": "36–60 Mo C10 Solar Tubular & LFP Storage Warranty",
+      "phones": [
+        {
+          "label": "Toll-Free Helpline",
+          "number": "1800 103 5454"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 70440 00000"
+        }
+      ],
+      "emails": [
+        "exidecare@exide.co.in",
+        "indlcare@exide.co.in"
+      ],
+      "complaint_portal_url": "https://www.exidecare.com/",
+      "portal_label": "Exide Care Warranty Portal"
+    },
+    {
+      "id": "amara-raja-amaron",
+      "company": "Amara Raja (Amaron Solar)",
+      "category": "Batteries & Storage",
+      "warranty_summary": "36–60 Mo Solar C10 Deep-Cycle Battery Warranty",
+      "phones": [
+        {
+          "label": "AMCARE Toll-Free",
+          "number": "1800 571 4848"
+        }
+      ],
+      "emails": [
+        "customercare@amararaja.com"
+      ],
+      "complaint_portal_url": "https://www.amaron.in/support",
+      "portal_label": "AMCARE Warranty Support"
+    },
+    {
+      "id": "okaya-solar",
+      "company": "Okaya Power (Solar & LFP)",
+      "category": "Batteries & Storage",
+      "warranty_summary": "36–60 Mo Solar Tubular · 5 Yr Lithium Storage",
+      "phones": [
+        {
+          "label": "Helpline & WhatsApp",
+          "number": "+91 9818909090"
+        }
+      ],
+      "emails": [
+        "care@okaya.in"
+      ],
+      "complaint_portal_url": "https://www.okayapower.com/customer-care",
+      "portal_label": "Okaya Customer Care"
+    },
+    {
+      "id": "eastman-solar",
+      "company": "Eastman Auto & Power",
+      "category": "Batteries & Storage",
+      "warranty_summary": "36–60 Mo Solar C10 Battery · 2–5 Yr Hybrid PCU",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 419 8610"
+        },
+        {
+          "label": "Support Helpline",
+          "number": "+91 80016 80016"
+        }
+      ],
+      "emails": [
+        "support@eaplworld.com"
+      ],
+      "complaint_portal_url": "https://www.eastmansolar.in/contact-us/",
+      "portal_label": "Eastman Solar Service Desk"
+    },
+    {
+      "id": "genus-innovation",
+      "company": "Genus Innovation",
+      "category": "Batteries & Storage",
+      "warranty_summary": "2–5 Yr Solar PCU & Tubular Storage Warranty",
+      "phones": [
+        {
+          "label": "Customer Service",
+          "number": "+91 96671 23456"
+        },
+        {
+          "label": "Sales / Support",
+          "number": "+91 97733 19407"
+        }
+      ],
+      "emails": [
+        "customer.care@genusinnovation.com",
+        "info@genusinnovation.com"
+      ],
+      "complaint_portal_url": "https://www.genusinnovation.com/customer-care/",
+      "portal_label": "Genus Complaint & Warranty Desk"
+    },
+    {
+      "id": "vguard-solar",
+      "company": "V-Guard Industries (Solar)",
+      "category": "Inverters & GTIs",
+      "warranty_summary": "2–5 Yr Solar Smart Inverters & Water Heaters",
+      "phones": [
+        {
+          "label": "Call Centre",
+          "number": "1860 180 3000"
+        },
+        {
+          "label": "Noida Helpline",
+          "number": "0120-4850100"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 96335 03333"
+        }
+      ],
+      "emails": [
+        "customercare@vguard.in"
+      ],
+      "complaint_portal_url": "https://www.vguard.in/customer-care",
+      "portal_label": "V-Guard Customer Care"
+    },
+    {
+      "id": "crompton-greaves",
+      "company": "Crompton (Solar Pumps & Fans)",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "2–5 Yr Solar Agricultural Pumps & Controllers",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 419 0505"
+        },
+        {
+          "label": "WhatsApp / Missed Call",
+          "number": "9228880505"
+        }
+      ],
+      "emails": [
+        "consumer.support@crompton.co.in"
+      ],
+      "complaint_portal_url": "https://www.crompton.co.in/pages/customer-support",
+      "portal_label": "Crompton Service Request"
+    },
+    {
+      "id": "panasonic-anchor",
+      "company": "Anchor by Panasonic (BOS)",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "2–5 Yr MCB, SPD, Isolators & Switchgear Replacement",
+      "phones": [
+        {
+          "label": "Support Helpline",
+          "number": "080-6984-1333"
+        }
+      ],
+      "emails": [
+        "helpline@in.panasonic.com",
+        "customer.care@in.panasonic.com"
+      ],
+      "complaint_portal_url": "https://lsin.panasonic.com/support",
+      "portal_label": "Panasonic Anchor Support"
+    },
+    {
+      "id": "schneider-electric",
+      "company": "Schneider Electric India",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "2–5 Yr ACDB/DCDB Switchgear, SPDs & Smart Breakers",
+      "phones": [
+        {
+          "label": "Toll-Free 1",
+          "number": "1800 103 0011"
+        },
+        {
+          "label": "Toll-Free 2",
+          "number": "1800 419 4272"
+        },
+        {
+          "label": "WhatsApp Support",
+          "number": "+91 74004 04041"
+        }
+      ],
+      "emails": [
+        "customercare.in@schneider-electric.com"
+      ],
+      "complaint_portal_url": "https://www.se.com/in/en/work/support/",
+      "portal_label": "Schneider Electric Support"
+    },
+    {
+      "id": "abb-india",
+      "company": "ABB India (Switchgear & Inverters)",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "2–5 Yr DC Disconnects, SPDs & MCCB Protection",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 420 0707"
+        }
+      ],
+      "emails": [
+        "lp.contactcenter@in.abb.com"
+      ],
+      "complaint_portal_url": "https://new.abb.com/indian-subcontinent/contact-us",
+      "portal_label": "ABB India Contact Center"
+    },
+    {
+      "id": "lauritz-knudsen-lt",
+      "company": "Lauritz Knudsen (formerly L&T E&A)",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "2–5 Yr AC/DC Switchgear, Contactors & Relay Protection",
+      "phones": [
+        {
+          "label": "Customer Interaction",
+          "number": "+91 22 69327800"
+        }
+      ],
+      "emails": [
+        "cic@LK-EA.com"
+      ],
+      "complaint_portal_url": "https://www.lk-ea.com/support",
+      "portal_label": "Lauritz Knudsen Customer Desk"
+    },
+    {
+      "id": "finolex-cables",
+      "company": "Finolex Cables",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "25 Yr UV-Stabilised TUV EN 50618 Solar DC Cables",
+      "phones": [
+        {
+          "label": "Customer Care Toll-Free",
+          "number": "1800 209 0166"
+        },
+        {
+          "label": "Electrician Helpline",
+          "number": "1800 300 11999"
+        }
+      ],
+      "emails": [
+        "sales@finolex.com"
+      ],
+      "complaint_portal_url": "https://www.finolex.com/contact-us/",
+      "portal_label": "Finolex Customer Care"
+    },
+    {
+      "id": "kei-industries",
+      "company": "KEI Industries",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "25 Yr Electron-Beam Cross-Linked Solar DC Cables",
+      "phones": [
+        {
+          "label": "Corporate Desk",
+          "number": "+91 11 2681 8942"
+        }
+      ],
+      "emails": [
+        "cs@kei-ind.com"
+      ],
+      "complaint_portal_url": "https://www.kei-ind.com/contact-us/",
+      "portal_label": "KEI Cables Support Desk"
+    },
+    {
+      "id": "rr-kabel",
+      "company": "RR Kabel",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "25 Yr TUV-Certified PV DC & AC Armored Cables",
+      "phones": [
+        {
+          "label": "Toll-Free",
+          "number": "1800 103 6633"
+        },
+        {
+          "label": "Helpline",
+          "number": "+91 99993 32676"
+        }
+      ],
+      "emails": [
+        "digitalsupport@rrglobal.com",
+        "mumbai.rrkabel@rrglobal.com"
+      ],
+      "complaint_portal_url": "https://www.rrkabel.com/contact-us/",
+      "portal_label": "RR Kabel Customer Support"
+    },
+    {
+      "id": "apar-industries",
+      "company": "APAR Industries (Solar Cables)",
+      "category": "Cables, BOS & Switchgear",
+      "warranty_summary": "25 Yr Anushakti & Solar E-Beam DC Cable Warranty",
+      "phones": [
+        {
+          "label": "Mumbai HQ 1",
+          "number": "022-25263400"
+        },
+        {
+          "label": "Mumbai HQ 2",
+          "number": "022-67800400"
+        }
+      ],
+      "emails": [
+        "info.cable@apar.com",
+        "corporate@apar.com"
+      ],
+      "complaint_portal_url": "https://apar.com/contact-us/",
+      "portal_label": "APAR Cables Support Desk"
+    }
+  ]
+}
